@@ -13,3 +13,13 @@ https://github.com/yeliu-deepmirror/SpykeTorch/commit/d5acab810da342498039c96620
 ## Test with a the MozafariDeep network structure
 
 https://github.com/yeliu-deepmirror/SpykeTorch/commit/cec98c4ef86db6d8cf1aab50ec7d4982061e5ee2
+
+```
+Size of the training set: 1962
+Size of the  testing set: 491
+```
+
+`Best Test: [0.50101833 0.49898167] (loose) [0.80448065 0.19551935]`
+
+the network might be to complicated for the task.
+
