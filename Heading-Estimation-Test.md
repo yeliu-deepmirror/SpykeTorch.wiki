@@ -1,3 +1,8 @@
+since [Head direction cell](https://en.wikipedia.org/wiki/Head_direction_cell)  Head direction cells (which fire when heading towards preferred fire direction) are found in human brain (as in [(PDF) The representation of space in the brain](https://www.researchgate.net/publication/311915392_The_representation_of_space_in_the_brain) ).
+
+* Network : image → direction label (0-20).
+* label interval angle : 180 / 20 = 9 degree.
+
 ## Test with jupyter notbook - Shallow network
 
 https://github.com/yeliu-deepmirror/SpykeTorch/commit/d5acab810da342498039c96620ee2a89835a2025
