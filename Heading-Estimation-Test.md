@@ -1,0 +1,10 @@
+## Test with jupyter notbook - Shallow network
+
+https://github.com/yeliu-deepmirror/SpykeTorch/commit/d5acab810da342498039c96620ee2a89835a2025
+
+![image](https://github.com/yeliu-deepmirror/SpykeTorch/assets/74998488/7714f7d1-7241-415e-8b8c-81c29aa2c86c)
+
+
+## Test with a the MozafariDeep network structure
+
+https://github.com/yeliu-deepmirror/SpykeTorch/commit/cec98c4ef86db6d8cf1aab50ec7d4982061e5ee2
